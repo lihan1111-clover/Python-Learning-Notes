@@ -8,51 +8,75 @@ It allows us to save information and use it later in our program.
 
 ## 2. Basic Syntax
 
+There are **4** types of variables :
+
+1.string
+
+2.integer
+
+3.float
+
+4.Boolean
+
+## 3. Examples
+
+**String**
+
 ```python
-variable_name = value
+name="Lihan"
 ```
 
-Example:
+**Integer**
 
 ```python
-name = "Alex"
-age = 20
+age=18
+height=180
+weight=70
 ```
 
-## 3. Explanation
+**Float**
+
+```python
+price=7.99
+```
+
+**Boolean**
+
+```python
+is_raining=True
+if is_raining:
+print("It is rainy")
+else:
+print("It is sunny")
+```
+
+## 4. Small Notes
 
 In the example above:
 
-- `name` is the variable name.
-- `"Alex"` is the value stored inside the variable.
-- `age` is another variable.
-- `20` is the value stored inside age.
+**You May Notice:**
 
-## 4. Example
+- For *String* ,you need to included **" "**
+
+- For *Integer* and *Float*,you dont need to add anything,just numbers
+
+- For *Boolean*,It is either **True** or **False**,Combining with *if* , *else* , *elif*
+
+- When you print it make sure do like this : `print("I am lihan")`, **" "** will show the thing you want to present on screen.
+
+## 5.Special Case
+
+**What if you wanna print something together with variables? :**
+
+- *Here is it :*
+
+- You need to use **f string**,together with variables **{ }**
 
 ```python
-name = "Alex"
-age = 20
-
-print(name)
-print(age)
+print(f"My name is {name}")
 ```
 
-## 5. Output
-
-```text
-Alex
-20
-```
-
-## 6. Important Notes
-
-- Variable names cannot start with numbers.
-- Python is case-sensitive.
-- Variables can store different types of data.
-- Variables can be reassigned.
-
-## 7. Common Mistakes
+## 6. Common Mistakes
 
 Incorrect:
 
