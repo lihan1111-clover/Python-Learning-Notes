@@ -1,4 +1,5 @@
 #Python calculator
+#just a basic calculator to let the user to choose operator(+ - * /) , then only can calculate
 
 operator = input("Enter an operator (+ - * /): ")
 num1 = float(input("Enter the 1st number: "))
