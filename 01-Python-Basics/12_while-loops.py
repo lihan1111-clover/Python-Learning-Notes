@@ -1,5 +1,5 @@
 # while loop = execute some code WHILE some condition remains true
-
+# while True: ---> continuously execute code
 #exp1
 name=input("Enter your name: ")
 
