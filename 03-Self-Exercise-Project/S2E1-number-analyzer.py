@@ -13,4 +13,4 @@ for i in range(starting_num,ending_num+1):
     if i%2==0:
         continue
     print(f"{i} is ODD")
-print("========================="
+print("=========================")
